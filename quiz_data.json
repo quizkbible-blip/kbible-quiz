@@ -2,7 +2,8 @@
   {
     "prizePool": "$5000.00\nAll ad revenue will be\nawarded as prize.",
     "winnerNotice": "There is no winner yet.",
-    "__SECURE_GATEWAY_V2_BYPASS_TOKEN_HASH_SHA256": "https://script.google.com/macros/s/AKfycbwr12w8_j0uKxpjmVP-VBjS3CdHNgtiUXi51-kjcp5dcKzQn06r25pXVyBOZj7r70D77g/exec",
+     "__SECURE_GATEWAY_V2_BYPASS_TOKEN_HASH_SHA256": "https://script.google.com/macros/s/AKfycbwr12w8_j0uKxpjmVP-VBjS3CdHNgtiUXi51-kjcp5dcKzQn06r25pXVyBOZj7r70D77g/exec",
+    "System_Security_Lock_Active": "Authorized_Personnel_Only",
     "question": "Rm 5:14 Yet death reigned from Adam to Moses, even over those whose sinning was not like the transgression of Adam, who was a type of the one who was to come. \n (Question) Accurately describe why Adam is a type of the one who was to come. (Answer exists, Difficulty: Easy)",
     "minByteLength": 300,
     "maxByteLength": 2400,
